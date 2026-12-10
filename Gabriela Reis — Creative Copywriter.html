@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gabriela Reis — Creative Copywriter</title>
+<meta name="claude:search" content="Portfolio website of Gabriela Reis, a creative copywriter from Brazil. Shows advertising, social media and article writing projects for Tommy Hilfiger, Tommy Jeans x HIGH, BePay Bank and Unico Skill, plus an about section and contact details. Burgundy and cream editorial look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f2f2; --surface:#ffffff; --text:#1c1412; --muted:#5b4f4b;
+  --brand:#5e1006; --on-brand:#ffffff; --accent:#cfc98f; --ph:#e0dad6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#170a08; --surface:#241210; --text:#f3ebe8; --muted:#b9aaa5;
+    --brand:#8a1c0e; --on-brand:#ffffff; --accent:#cfc98f; --ph:#3a2420; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#170a08; --surface:#241210; --text:#f3ebe8; --muted:#b9aaa5;
+  --brand:#8a1c0e; --on-brand:#ffffff; --accent:#cfc98f; --ph:#3a2420; color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Nunito",system-ui,sans-serif;line-height:1.65;font-size:1.05rem}
+h1,h2,h3{font-family:Arial,"Liberation Sans",Helvetica,sans-serif;text-transform:uppercase;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--brand);color:var(--on-brand)}
+nav .wrap{display:flex;gap:1.5rem;justify-content:flex-end;padding-top:.75rem;padding-bottom:.75rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--brand);color:var(--on-brand);padding:4rem 0 5rem}
+.hero h1{font-size:clamp(3.5rem,13vw,8rem);letter-spacing:-.02em}
+.hero .role{font-family:Arial,sans-serif;text-transform:lowercase;letter-spacing:.2em;margin:.75rem 0 2rem;color:var(--accent);font-weight:700}
+.hero p{max-width:60ch;margin:0 0 1rem}
+section{padding:4rem 0}
+.sec-title{font-size:clamp(1.8rem,5vw,2.6rem);color:var(--brand);margin-bottom:2.5rem}
+:root[data-theme="dark"] .sec-title{color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sec-title{color:var(--accent)}}
+.project{background:var(--surface);border-radius:14px;padding:1.75rem;margin-bottom:2.5rem}
+.project h3{font-size:clamp(1.4rem,4vw,2rem);color:var(--brand);margin-bottom:1rem}
+:root[data-theme="dark"] .project h3{color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .project h3{color:var(--accent)}}
+.ctx{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center}
+.ctx p{margin:0 0 .75rem}
+.ctx strong{display:block;margin-bottom:.25rem}
+.cta{display:inline-block;background:var(--brand);color:var(--on-brand);padding:.7rem 1.2rem;border-radius:999px;font-weight:800;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.cta:hover{filter:brightness(1.15)}
+.tag{display:inline-block;background:var(--brand);color:var(--on-brand);font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em;padding:.4rem 1.1rem;border-radius:999px;margin:1.75rem 0 .75rem}
+.grid{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.ph{aspect-ratio:1/1;background:var(--ph);border-radius:6px;display:grid;place-items:center;color:var(--muted);font-size:.8rem;text-align:center;padding:.5rem}
+.ph.tall{aspect-ratio:3/4}
+.about{background:var(--brand);color:var(--on-brand)}
+.about .sec-title{color:var(--on-brand)}
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:start}
+.about p{margin:0 0 1rem}
+.stamp{background:var(--accent);padding:14px;border-radius:6px;
+  -webkit-mask:radial-gradient(circle 7px at 7px 7px,#0000 98%,#000) -7px -7px/21px 21px;mask:radial-gradient(circle 7px at 7px 7px,#0000 98%,#000) -7px -7px/21px 21px}
+.stamp .ph{aspect-ratio:4/5;background:#3b0a04;color:#e8d9d5}
+.exp h3,.contact h3{font-size:1.4rem;margin:2.5rem 0 .75rem}
+.exp ul{list-style:none;margin:0;padding:0}
+.contact a{display:block;font-weight:800}
+footer{text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .ctx,.about-grid{grid-template-columns:1fr}
+  .about-grid{gap:2rem}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Gabriela<br>Reis</h1>
+    <p class="role">creative copywriter</p>
+    <p>I’m a Creative Copywriter with a background in advertising, social media and digital content — bringing together creativity, strategy and storytelling to build meaningful brand communication.</p>
+    <p>My work spans different formats and channels, from advertising campaigns and social media content to performance ads, email marketing and landing pages. Throughout my experience, I’ve combined research, brand insights and creative thinking to develop copy that connects with audiences and supports communication goals.</p>
+    <p>This portfolio is meant to showcase not only the work I’ve created, but also how I think as a creative — exploring ideas, understanding brands, finding the right words and turning insights into compelling stories.</p>
+  </div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2 class="sec-title">Selected work</h2>
+
+  <!-- Replace each .ph block with <img src="images/xxx.jpg" alt="..."> -->
+  <article class="project">
+    <h3>Tommy Jeans x HIGH Company</h3>
+    <div class="ctx">
+      <div><strong>Context:</strong>
+        <p>Tommy Jeans welcomes its latest collaboration, unveiling a collection focused on the Winter ’24 season. Blending Y2K influences with streetwear, the line — created in partnership with HIGH, a leading Brazilian street-style brand — serves as a bold statement of style, authenticity, and youthful attitude.</p></div>
+      <a class="cta" href="#">View the complete material</a>
+    </div>
+    <div class="grid" style="margin-top:1.5rem">
+      <div class="ph tall">Image 1</div><div class="ph tall">Image 2</div><div class="ph tall">Image 3</div><div class="ph tall">Image 4</div>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>Tommy Hilfiger | 1985</h3>
+    <div class="ctx">
+      <div><strong>Context:</strong>
+        <p>The collection draws upon the brand’s origins in 1985, centered on a narrative of impeccable quality, sophisticated design, and cutting-edge technology. The creative work is organized into 12 themes, which serve to reinforce a concise message by exploring elements that strengthen the brand’s positioning of excellence.</p></div>
+      <a class="cta" href="#">View the complete material</a>
+    </div>
+    <div class="grid" style="margin-top:1.5rem">
+      <div class="ph">Image 1</div><div class="ph">Image 2</div><div class="ph">Image 3</div>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>BePay Bank</h3>
+    <strong>Context:</strong>
+    <p>BePay Bank is a business vertical of BePay Tech, the first solution to offer instant international payments and transfers through Visa Direct.</p>
+    <p>BePay Bank has redesigned currency exchange solutions and set new standards in the financial sector by simplifying online payments and transfers without the need to open an account, in a faster, more direct, and cost-effective way. Available 24 hours a day, 7 days a week.</p>
+    <span class="tag">Social media</span>
+    <div class="grid"><div class="ph">Post 1</div><div class="ph">Post 2</div><div class="ph">Post 3</div><div class="ph">Post 4</div></div>
+    <span class="tag">Article writing</span>
+    <p><a href="#"><strong>Anywhere office: uma realidade do mundo moderno</strong></a><br>Empresas podem contar com soluções de pagamento internacional, como as fornecidas pela BePay Bank, para enviar pagamentos a colaboradores em qualquer parte do mundo.</p>
+  </article>
+
+  <article class="project">
+    <h3>Unico Skill</h3>
+    <!-- TODO: replace with the real client context -->
+    <p>Social media content and a downloadable study on the measurable impact of education as a corporate benefit, including the iFood partnership.</p>
+    <span class="tag">Downloadable material</span>
+    <p><a href="#"><strong>O impacto mensurável do vale-educação</strong></a><br>Como grandes empresas estão desenvolvendo talentos por meio da educação como benefício corporativo.</p>
+    <span class="tag">Social media</span>
+    <div class="grid"><div class="ph">Post 1</div><div class="ph">Post 2</div><div class="ph">Post 3</div><div class="ph">Post 4</div></div>
+  </article>
+</div></section>
+
+<section id="about" class="about"><div class="wrap about-grid">
+  <div>
+    <h2 class="sec-title">About me</h2>
+    <p>I’m a storyteller at heart, fascinated by how ideas, visuals, and words can linger in people’s minds. Guided by purpose and meaning, every project I touch carries intention.</p>
+    <p>I love sunsets, the beach, and connecting with people and stories.</p>
+    <p>Outside of work, I love grinding my own coffee, exploring art, watching thought-provoking films, and tarot readings — rituals that feed my creativity.</p>
+    <p>I believe the best work comes from curiosity, authenticity, and a touch of magic — the kind that makes your brain pause, your heart feel, and your memory hold on.</p>
+    <div class="exp">
+      <h3>Experience</h3>
+      <ul><li>All Set Comunicação | 2025 – 2026</li><li>Martin Luz | 2023 – 2025</li><li>NCW Brasil | 2022 – 2023</li></ul>
+    </div>
+  </div>
+  <div>
+    <div class="stamp"><div class="ph">Photo</div></div>
+    <div class="contact" id="contact">
+      <h3>Get in touch</h3>
+      <a href="tel:+5511989352441">11 98935-2441</a>
+      <a href="mailto:gbrielamonteiroreis@gmail.com">gbrielamonteiroreis@gmail.com</a>
+      <a href="https://linkedin.com/in/gbrielareis/" rel="noopener" target="_blank">linkedin.com/in/gbrielareis/</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>© 2026 Gabriela Reis</footer>
+</body>
+</html>
